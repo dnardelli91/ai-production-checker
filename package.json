@@ -1,0 +1,25 @@
+{
+  "name": "ai-production-checker",
+  "version": "1.0.0",
+  "description": "CLI tool to evaluate if an AI feature is production-ready before shipping",
+  "main": "dist/index.js",
+  "bin": {
+    "ai-check": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["ai", "production", "cli", "readiness", "checklist"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
